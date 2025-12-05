@@ -1,0 +1,102 @@
+/* Personality page styles */
+
+.trait-list { 
+    list-style: none;	 
+    padding: 0;	 
+    position: relative;	 
+    display: grid;	 
+    gap: 15px;	 
+}
+
+.trait-list li { 
+    margin: 0;	 
+    padding: 8px 0;	 
+    background: transparent;	 
+}
+
+
+.personality-summary { 
+    max-width: 900px;	 
+    margin: 10px auto 6px auto;	 
+    padding: 12px 14px;
+    background: rgba(255, 241, 250, 0.905);	 
+    font-size: 1rem;	 
+    color: #4a3b58;	
+    border-radius: 10px; 
+}
+
+.prefs-row {
+    max-width: 1000px;	 
+    margin: 16px auto 28px auto;	 
+    display: grid;	 
+    grid-template-columns: 1fr 260px 1fr;	 
+    gap: 18px;	 
+    align-items: start;	 
+    padding: 0 12px;	 
+}
+
+
+.prefs-card {	 
+    border-radius: 8px;	 
+    padding: 12px;	 
+    background: rgba(255, 241, 250, 0.905);		 
+}
+
+
+.prefs-card h3 {
+    margin-top: 0;	 
+    font-size: 1.1rem;	 
+}
+
+
+.prefs-image {
+    display:flex;	 
+    align-items:center;	 
+    justify-content:center;	 
+}
+
+
+.prefs-image img {
+    width: auto;	 
+    height: 800px;	 
+    display:block;	 
+    object-fit:contain;	 
+    border-radius:6px;	 
+}
+
+
+
+
+/*for smaller screens*/
+
+@media (max-width: 880px) { 
+	.prefs-row { grid-template-columns: 1fr 180px 1fr;	 } 
+	.prefs-image img { width: 160px;	 } 
+}
+
+@media (max-width: 640px) { 
+	.prefs-row { 
+		grid-template-columns: 1fr;	 
+		margin: 16px auto 28px auto;
+	} 
+	.prefs-image { 
+		order: 2;	 
+		margin: 12px 0;	 
+	} 
+	.prefs-image img {
+		width: 170%;
+		height: auto;
+		max-width: 170%;
+	}
+	.prefs-card { 
+		order: initial;	 
+	} 
+}
+
+@media (max-width: 480px) {
+	.prefs-image img {
+		width: 100%;
+		height: auto;
+		max-width: none;
+	}
+}
